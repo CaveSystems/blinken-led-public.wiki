@@ -1,5 +1,3 @@
-# Betriebsmodi
-
 ## Initialer Modus
 Keine Konfiguration verfügbar
 
